@@ -20,3 +20,9 @@ Open `index.html` in any browser to play.
 - Touch + mouse support, responsive layout, match score HUD and end banners
 
 Built with an AI coding assistant for the make.fun "Make the best curling game" bounty.
+
+![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)
+![rank](https://make.fun/badge/best-curling-game-20261228-2125/RuiyaoBen1/curling-clash/rank.svg)
+![reward](https://make.fun/badge/best-curling-game-20261228-2125/RuiyaoBen1/curling-clash/reward.svg)
+
+Entry for the make.fun bounty: https://make.fun/bounty/best-curling-game-20261228-2125
