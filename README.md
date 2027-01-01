@@ -21,8 +21,8 @@ Open `index.html` in any browser to play.
 
 Built with an AI coding assistant for the make.fun "Make the best curling game" bounty.
 
-![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)
-![rank](https://make.fun/badge/best-curling-game-20261228-2125/RuiyaoBen1/curling-clash/rank.svg)
-![reward](https://make.fun/badge/best-curling-game-20261228-2125/RuiyaoBen1/curling-clash/reward.svg)
+[![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/RuiyaoBen1/curling-clash/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/RuiyaoBen1/curling-clash/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
 
-Entry for the make.fun bounty: https://make.fun/bounty/best-curling-game-20261228-2125
+[Make the best curling game — make.fun bounty](https://make.fun/bounty/best-curling-game-20261228-2125)
